@@ -30,3 +30,19 @@ This document outlines our approach to monitoring deforestation using satellite 
 - Reduction in illegal logging incidents
 - Faster response times to deforestation events
 - Increased community reporting participation
+## Technology Stack
+
+### Backend
+- Python with scikit-learn for machine learning
+- GDAL for geospatial data processing
+- PostgreSQL with PostGIS for spatial data storage
+
+### Frontend
+- React.js for dashboard interface
+- Leaflet or Mapbox for interactive maps
+- D3.js for data visualization
+
+### Infrastructure
+- AWS S3 for satellite imagery storage
+- Docker for containerization
+- GitHub Actions for CI/CD pipeline
